@@ -1,0 +1,33 @@
+{{ $s := hugo.Data.site }}
+{{ $p := $s.pillars }}
+<section class="pillars section" id="approach">
+  <div class="container pillars__grid">
+
+    <div class="pillars__aside">
+      <p class="label reveal">{{ $p.label }}</p>
+      <h2 class="section-heading reveal" style="--d:.08s">{{ $p.heading_html | safeHTML }}</h2>
+      <p class="section-intro reveal" style="--d:.16s">{{ $p.intro }}</p>
+      <p class="pillars__note reveal" style="--d:.24s">{{ $p.eos_note }}</p>
+      <a class="text-link reveal" style="--d:.3s" href="{{ $p.eos_url }}" rel="noopener">
+        {{ $p.eos_link_label }}
+        <span aria-hidden="true">→</span>
+      </a>
+    </div>
+
+    <ol class="pillars__list" role="list">
+      {{ range $i, $item := $p.items }}
+        <li class="pillar reveal" style="--d:.{{ add $i 1 }}s">
+          <span class="pillar__num" aria-hidden="true">{{ $item.num }}</span>
+          <div class="pillar__body">
+            <h3 class="pillar__title">{{ $item.title }}</h3>
+            <p class="pillar__text">{{ $item.body }}</p>
+          </div>
+          <span class="pillar__arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </li>
+      {{ end }}
+    </ol>
+
+  </div>
+</section>

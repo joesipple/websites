@@ -1,0 +1,29 @@
+{{ $s := hugo.Data.site }}
+<header class="site-header" data-header>
+  <div class="container site-header__inner">
+    <a class="brand" href="#top" aria-label="{{ $s.brand.name }} — home">
+      <span class="brand__mark" aria-hidden="true">{{ $s.brand.monogram }}</span>
+      <span class="brand__text">
+        <span class="brand__name">{{ $s.brand.name }}</span>
+        <span class="brand__tag">{{ $s.brand.tagline }}</span>
+      </span>
+    </a>
+
+    <nav class="site-nav" id="site-nav" aria-label="Primary" data-nav>
+      <ul class="site-nav__list">
+        {{ range $s.nav }}
+          <li><a class="site-nav__link" href="{{ .url }}">{{ .label }}</a></li>
+        {{ end }}
+      </ul>
+      <a class="btn btn--primary btn--sm site-nav__cta" href="{{ $s.hero.primary_cta.url }}">
+        Book a call
+      </a>
+    </nav>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+      <span class="sr-only">Menu</span>
+      <span class="nav-toggle__bar" aria-hidden="true"></span>
+      <span class="nav-toggle__bar" aria-hidden="true"></span>
+    </button>
+  </div>
+</header>

@@ -1,0 +1,13 @@
+{{ $s := hugo.Data.site }}
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    {{ range seq 1 2 }}
+      <div class="marquee__group">
+        {{ range $s.marquee }}
+          <span class="marquee__item">{{ . }}</span>
+          <span class="marquee__star">✦</span>
+        {{ end }}
+      </div>
+    {{ end }}
+  </div>
+</div>

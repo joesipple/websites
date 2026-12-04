@@ -1,0 +1,113 @@
+{{ $s := hugo.Data.site }}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add('js');</script>
+
+<title>{{ .Title }}</title>
+<meta name="description" content="{{ .Description | default .Site.Params.description }}">
+<link rel="canonical" href="{{ .Permalink }}">
+<meta name="theme-color" content="#0f1d16">
+
+{{/* Open Graph + Twitter */}}
+{{ $desc := .Description | default .Site.Params.description }}
+{{ $ogImage := "" }}
+{{ with resources.Get "images/og.png" }}{{ $ogImage = .Permalink | absURL }}{{ end }}
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ $s.brand.name }}">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="{{ .Title }}">
+<meta property="og:description" content="{{ $desc }}">
+<meta property="og:url" content="{{ .Permalink }}">
+{{ with $ogImage }}
+  <meta property="og:image" content="{{ . }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Pieter D. Winne — Certified EOS Implementer and leadership coach">
+{{ end }}
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ .Title }}">
+<meta name="twitter:description" content="{{ $desc }}">
+{{ with $ogImage }}<meta name="twitter:image" content="{{ . }}">{{ end }}
+
+{{/* Fonts */}}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400..700;1,400..700&family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..700,0..100,0..1;1,9..144,300..700,0..100,0..1&display=swap" rel="stylesheet">
+
+{{/* Icons */}}
+<link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{{ "apple-touch-icon.png" | relURL }}">
+
+{{/* Styles */}}
+{{ with resources.Get "css/main.css" }}
+  {{ $css := . | minify | fingerprint }}
+  <link rel="stylesheet" href="{{ $css.RelPermalink }}">
+{{ end }}
+
+{{/* Structured data */}}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": {{ $s.brand.name | jsonify | safeJS }},
+  "jobTitle": ["EOS Implementer", "Leadership Coach", "Teacher", "Facilitator"],
+  "description": {{ .Site.Params.description | jsonify | safeJS }},
+  "email": "mailto:pieter.winne@eosworldwide.com",
+  "telephone": "+1-810-280-3351",
+  "url": {{ .Permalink | jsonify | safeJS }},
+  "sameAs": [
+    "https://linkedin.com/in/pieterdwinne",
+    "https://implementer.eosworldwide.com/pieter-winne/"
+  ],
+  "worksFor": { "@type": "Organization", "name": "Winne Acres Convention Center" },
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Marine City",
+    "addressRegion": "MI",
+    "addressCountry": "US"
+  },
+  "areaServed": [
+    { "@type": "AdministrativeArea", "name": "Southeast Michigan" },
+    { "@type": "City", "name": "Marine City" },
+    { "@type": "City", "name": "Sterling Heights" },
+    { "@type": "City", "name": "Detroit" }
+  ],
+  "knowsAbout": [
+    "Entrepreneurial Operating System (EOS)",
+    "Leadership development",
+    "Vision and traction planning",
+    "Team health and accountability",
+    "Executive coaching"
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "EOS Implementation Services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "EOS® Implementation",
+          "description": "Guide leadership teams through the Entrepreneurial Operating System: shared vision, disciplined traction, and organizational health."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Leadership Team Facilitation",
+          "description": "Facilitate the meetings and quarterly sessions that build discipline, accountability, and momentum."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Leadership Development Coaching",
+          "description": "Coach business owners and leadership teams pursuing sustainable growth."
+        }
+      }
+    ]
+  }
+}
+</script>

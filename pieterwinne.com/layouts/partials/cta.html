@@ -1,0 +1,20 @@
+{{ $s := hugo.Data.site }}
+{{ $c := $s.contact }}
+<section class="cta section" id="contact">
+  <div class="cta__backdrop" aria-hidden="true"></div>
+  <div class="container cta__inner">
+    <p class="label label--light reveal">{{ $c.label }}</p>
+    <h2 class="cta__heading reveal" style="--d:.08s">{{ $c.heading_html | safeHTML }}</h2>
+    <p class="cta__body reveal" style="--d:.16s">{{ $c.body }}</p>
+
+    <div class="cta__actions reveal" style="--d:.24s">
+      <a class="btn btn--brass" href="{{ $c.primary_cta.url }}">
+        {{ $c.primary_cta.label }}
+        <svg class="btn__icon" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
+          <path d="M1 8h13M9 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+      <a class="btn btn--outline-light" href="{{ $c.secondary_cta.url }}">{{ $c.secondary_cta.label }}</a>
+    </div>
+  </div>
+</section>

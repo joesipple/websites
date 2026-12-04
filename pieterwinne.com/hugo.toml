@@ -1,0 +1,16 @@
+baseURL = "https://pieterwinne.com/"
+title = "Pieter D. Winne"
+disableHugoGeneratorInject = true
+disableKinds = ["taxonomy", "term"]
+enableRobotsTXT = true
+
+[params]
+  author = "Pieter D. Winne"
+  description = "Certified EOS Implementer® helping leadership teams in Southeast Michigan turn effort into clarity and growth — vision, traction®, and a healthy team."
+
+[caches]
+  [caches.images]
+    dir = ":cacheDir/images"
+
+[taxonomies]
+

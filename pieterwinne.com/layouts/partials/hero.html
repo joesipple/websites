@@ -1,0 +1,48 @@
+{{ $s := hugo.Data.site }}
+{{ $h := $s.hero }}
+<section class="hero" id="top">
+  <div class="hero__backdrop" aria-hidden="true"></div>
+  <div class="container hero__grid">
+
+    <div class="hero__content">
+      <p class="kicker rise" style="--d:.05s">
+        <span class="kicker__rule" aria-hidden="true"></span>{{ $h.kicker }}
+      </p>
+
+      <h1 class="hero__title rise" style="--d:.15s">{{ $h.title_html | safeHTML }}</h1>
+
+      <p class="hero__lead rise" style="--d:.28s">{{ $h.lead | safeHTML }}</p>
+
+      <div class="hero__ctas rise" style="--d:.4s">
+        <a class="btn btn--primary" href="{{ $h.primary_cta.url }}">
+          {{ $h.primary_cta.label }}
+          <svg class="btn__icon" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
+            <path d="M1 8h13M9 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+        <a class="btn btn--ghost" href="{{ $h.secondary_cta.url }}">{{ $h.secondary_cta.label }}</a>
+      </div>
+
+      <ul class="hero__chips rise" style="--d:.52s" role="list">
+        {{ range $h.chips }}
+          <li class="chip">{{ . }}</li>
+        {{ end }}
+      </ul>
+    </div>
+
+    <figure class="hero__portrait rise" style="--d:.3s">
+      <div class="portrait-frame">
+        {{ with resources.Get $h.portrait.image }}
+          {{ $img := .Resize "684x webp q85" }}
+          <img class="portrait-frame__img"
+               src="{{ $img.RelPermalink }}"
+               width="{{ $img.Width }}" height="{{ $img.Height }}"
+               alt="Pieter D. Winne — Certified EOS Implementer and leadership coach" fetchpriority="high">
+        {{ end }}
+        <span class="portrait-frame__ring" aria-hidden="true"></span>
+      </div>
+      <figcaption class="sr-only">{{ $s.brand.name }} — {{ $s.brand.tagline }}</figcaption>
+    </figure>
+
+  </div>
+</section>

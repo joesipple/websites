@@ -1,0 +1,184 @@
+# Single source of truth for all site content.
+# Edit this file to update copy without touching templates.
+
+brand:
+  name: "Pieter D. Winne"
+  monogram: "PDW"
+  tagline: "Teacher. Coach. Facilitator."
+
+nav:
+  - label: "EOS"
+    url: "#approach"
+  - label: "Results"
+    url: "#results"
+  - label: "About"
+    url: "#about"
+  - label: "Contact"
+    url: "#contact"
+
+hero:
+  kicker: "Certified EOS Implementer® · Marine City, Michigan"
+  title_html: "I've trained leaders from the <em>field</em> to the <em>Fortune 100</em>."
+  lead: >-
+    I'm Pieter Winne — U.S. Army Ranger veteran, teacher, coach, and
+    Certified EOS Implementer®. I help loyal, hard-working leadership teams
+    turn effort into clarity and growth — without losing
+    the heart that makes them who they are.
+  primary_cta:
+    label: "Book a 15-minute call"
+    url: "https://calendly.com/pieterwinne"
+  secondary_cta:
+    label: "See how I work"
+    url: "#approach"
+  chips:
+    - "U.S. Army Ranger Veteran — 75th Ranger Regiment"
+    - "50+ leadership teams · 400+ sessions"
+    - "Owner, Winne Acres Convention Center"
+  portrait:
+    image: "images/pieter-hero.png"
+
+marquee:
+  - "Vision"
+  - "Traction®"
+  - "Healthy"
+  - "Accountability"
+  - "Momentum"
+  - "Clarity"
+  - "Execution"
+
+pillars:
+  label: "EOS"
+  heading_html: "Three outcomes.<br>One <em>simple system</em>."
+  intro: >-
+    The Entrepreneurial Operating System® (EOS®) is the complete, practical
+    system I use to give back everything two decades of service, business,
+    and coaching taught me. We focus on three things until they're yours:
+  eos_note: >-
+    EOS® powers 30,000+ companies worldwide. I've implemented it with more
+    than 50 leadership teams across Southeast Michigan.
+  eos_url: "https://implementer.eosworldwide.com/pieter-winne/"
+  eos_link_label: "See my official EOS profile"
+  items:
+    - num: "01"
+      title: "Vision"
+      body: >-
+        Get your leadership team 100% on the same page about where the
+        organization is going — and exactly how it's going to get there.
+        No more guessing, no more hallway conversations.
+    - num: "02"
+      title: "Traction®"
+      body: >-
+        Build the discipline and accountability to execute really well, so
+        every part of the vision actually happens — quarter after quarter,
+        not just at kickoff.
+    - num: "03"
+      title: "Healthy"
+      body: >-
+        Turn a group of smart, busy people into a healthy, functional,
+        cohesive team that can resolve conflict, carry weight, and handle
+        any level together.
+
+stats:
+  label: "Measured in outcomes"
+  items:
+    - value: 50
+      suffix: "+"
+      label: "leadership teams partnered with"
+    - value: 400
+      suffix: "+"
+      label: "sessions facilitated in the field"
+    - value: "$130M"
+      label: "revenue reached — up from $25M over 9 years"
+      static: true
+    - value: "75th"
+      label: "Ranger Regiment, U.S. Army"
+      static: true
+
+about:
+  label: "About"
+  heading_html: "Military precision, <em>human heart</em>."
+  portrait:
+    image: "images/pieter-portrait.png"
+    alt: "Portrait of Pieter D. Winne"
+  badge:
+    image: "images/sdvosb-badge.png"
+    alt: "Service-Disabled Veteran-Owned Small Business badge"
+    caption: "Service-Disabled Veteran-Owned Small Business"
+  blocks:
+    - text: >-
+        I'm a U.S. Army Ranger veteran — I served with the elite 75th Ranger
+        Regiment. The Regiment gave me more than a career; it gave me a
+        standard: prepare thoroughly, aim high, and leave no doubt on the
+        objective.
+      lesson: "Set big, hairy, audacious goals — and let nothing stop you from achieving them."
+    - text: >-
+        After serving, I began my professional career in corporate America,
+        where I found an unexpected passion: coaching, teaching, and
+        facilitating leadership growth in others.
+      lesson: "Helping others achieve their dreams is deeply rewarding — but an entrepreneurial spirit inside a large organization can be stifling."
+    - text: >-
+        So I joined the leadership team of an entrepreneurial company,
+        responsible for leadership development across the entire
+        organization. Over nine years, we grew it from $25M to $130M in
+        revenue — and along the way I coached countless business owners who
+        were hungry for the same growth.
+      lesson: "Helping business owners achieve their dreams is the most rewarding work of my professional life."
+    - text: >-
+        When it was time for my own entrepreneurial leap, one of those
+        business owners pointed me to EOS® — and I found the complete,
+        systematic approach I'd been searching for. Today, as a Certified
+        EOS Implementer®, I bring a "help first" mentality to every team I
+        serve — and I host leadership sessions at Winne Acres, my
+        convention center in Marine City, while working with teams
+        throughout Southeast Michigan.
+  timeline:
+    - era: "Service"
+      detail: "U.S. Army Ranger · 75th Ranger Regiment"
+    - era: "Corporate America"
+      detail: "Discovered a passion for coaching leaders"
+    - era: "Proven Results"
+      detail: "$25M → $130M in revenue over 9 years"
+    - era: "2018 — Today"
+      detail: "Certified EOS Implementer® · 50+ teams, 400+ sessions"
+
+contact:
+  label: "What's next"
+  heading_html: "Start with a <em>15-minute call</em>."
+  body: >-
+    Contact me for a 15-minute call, and if I feel I can help, I'll
+    personally work with your team for a free 90-minute session — so you can
+    see what healthy and strong can look like for your organization. No
+    pressure. Just a real conversation. I'm based in Marine City and work
+    with leadership teams throughout Southeast Michigan — Sterling Heights,
+    Detroit, and everywhere in between.
+  primary_cta:
+    label: "Schedule your call"
+    url: "https://calendly.com/pieterwinne"
+  secondary_cta:
+    label: "Email me"
+    url: "mailto:pieter.winne@eosworldwide.com"
+  details:
+    - label: "Email"
+      value: "pieter.winne@eosworldwide.com"
+      url: "mailto:pieter.winne@eosworldwide.com"
+    - label: "Phone"
+      value: "810-280-3351"
+      url: "tel:+18102803351"
+    - label: "Based in"
+      value: "Marine City, Michigan"
+    - label: "Serving"
+      value: "Sterling Heights · Detroit · Southeast Michigan"
+    - label: "LinkedIn"
+      value: "linkedin.com/in/pieterdwinne"
+      url: "https://linkedin.com/in/pieterdwinne"
+
+footer:
+  blurb: >-
+    U.S. Army Ranger veteran, Certified EOS Implementer®, and owner of
+    Winne Acres Convention Center in Marine City, Michigan.
+  trademark: >-
+    EOS®, Entrepreneurial Operating System®, and Traction® are registered
+    trademarks of EOS Worldwide, LLC. Used under certification as an EOS
+    Implementer®. This site is independent of and not endorsed by EOS
+    Worldwide.
+  copyright: "© 2026 Pieter D. Winne — Teacher. Coach. Facilitator."

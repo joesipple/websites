@@ -1,0 +1,19 @@
+{{ $s := hugo.Data.site }}
+{{ $st := $s.stats }}
+<section class="stats section" id="results">
+  <div class="container">
+    <p class="label label--center reveal">{{ $st.label }}</p>
+    <dl class="stats__grid">
+      {{ range $i, $item := $st.items }}
+        <div class="stat reveal" style="--d:.{{ add $i 1 }}s">
+          {{ if $item.static }}
+            <dt class="stat__value">{{ $item.value }}</dt>
+          {{ else }}
+            <dt class="stat__value" data-count-to="{{ $item.value }}" data-suffix="{{ $item.suffix }}">0{{ with $item.suffix }}{{ . }}{{ end }}</dt>
+          {{ end }}
+          <dd class="stat__label">{{ $item.label }}</dd>
+        </div>
+      {{ end }}
+    </dl>
+  </div>
+</section>

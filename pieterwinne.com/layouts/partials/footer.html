@@ -1,0 +1,36 @@
+{{ $s := hugo.Data.site }}
+{{ $f := $s.footer }}
+<footer class="footer">
+  <div class="container footer__grid">
+    <div class="footer__brand">
+      <span class="brand__mark brand__mark--footer" aria-hidden="true">{{ $s.brand.monogram }}</span>
+      <p class="footer__name">{{ $s.brand.name }}</p>
+      <p class="footer__blurb">{{ $f.blurb }}</p>
+    </div>
+
+    <nav class="footer__nav" aria-label="Footer">
+      <p class="footer__heading">Explore</p>
+      <ul role="list">
+        {{ range $s.nav }}
+          <li><a href="{{ .url }}">{{ .label }}</a></li>
+        {{ end }}
+      </ul>
+    </nav>
+
+    <div class="footer__contact">
+      <p class="footer__heading">Get in touch</p>
+      <ul role="list">
+        {{ range $s.contact.details }}
+          <li>
+            {{ if .url }}<a href="{{ .url | safeURL }}" rel="noopener">{{ .value }}</a>{{ else }}{{ .value }}{{ end }}
+          </li>
+        {{ end }}
+      </ul>
+    </div>
+  </div>
+
+  <div class="container footer__legal">
+    <p class="footer__trademark">{{ $f.trademark }}</p>
+    <p class="footer__copyright">{{ $f.copyright }}</p>
+  </div>
+</footer>
