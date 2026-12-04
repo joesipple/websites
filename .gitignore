@@ -1,0 +1,24 @@
+# --- Hugo build artifacts (apply to every site in subdirectories) ---
+public/
+**/resources/_gen/
+.hugo_build.lock
+.hugo_stats.json
+
+# --- Hugo modules (if any site uses Hugo Modules) ---
+hugo_modules.json
+
+# --- OS noise ---
+.DS_Store
+Thumbs.db
+
+# --- Editors ---
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# --- Environment / secrets ---
+.env
+.env.*
+!.env.example
