@@ -31,6 +31,18 @@
     </div>
 
     <figure class="hero__portrait rise" style="--d:.3s">
+      <svg class="hero__compass" viewBox="0 0 400 400" aria-hidden="true">
+        <g fill="none" stroke="currentColor" stroke-width="1">
+          <circle cx="200" cy="200" r="196"/>
+          <circle cx="200" cy="200" r="152" stroke-dasharray="2 6"/>
+          <circle cx="200" cy="200" r="98"/>
+          <path d="M200 4v52M200 344v52M4 200h52M344 200h52"/>
+          <path d="M61 61l32 32M339 61l-32 32M61 339l32-32M339 339l-32-32" opacity=".55"/>
+        </g>
+        <path d="M200 58 L211 189 L342 200 L211 211 L200 342 L189 211 L58 200 L189 189 Z" fill="currentColor" opacity=".45"/>
+        <path d="M200 118 L206 194 L282 200 L206 206 L200 282 L194 206 L118 200 L194 194 Z" fill="currentColor" opacity=".3" transform="rotate(45 200 200)"/>
+      </svg>
+
       <div class="portrait-frame">
         {{ with resources.Get $h.portrait.image }}
           {{ $img := .Resize "684x webp q85" }}
@@ -41,8 +53,28 @@
         {{ end }}
         <span class="portrait-frame__ring" aria-hidden="true"></span>
       </div>
+
+      <div class="seal" aria-hidden="true">
+        <svg class="seal__ring" viewBox="0 0 200 200">
+          <defs>
+            <path id="seal-arc" d="M100 100 m-71 0 a71 71 0 1 1 142 0 a71 71 0 1 1 -142 0"/>
+          </defs>
+          <circle class="seal__edge" cx="100" cy="100" r="96"/>
+          <circle class="seal__edge seal__edge--inner" cx="100" cy="100" r="55"/>
+          <text class="seal__text">
+            <textPath href="#seal-arc" textLength="444">CERTIFIED EOS IMPLEMENTER&#174; &#10022; 75TH RANGER REGIMENT &#10022;</textPath>
+          </text>
+        </svg>
+        <span class="seal__core">PDW</span>
+      </div>
+
       <figcaption class="sr-only">{{ $s.brand.name }} — {{ $s.brand.tagline }}</figcaption>
     </figure>
 
+  </div>
+
+  <div class="hero__scroll rise" style="--d:.7s" aria-hidden="true">
+    <span class="hero__scroll-text">Scroll</span>
+    <span class="hero__scroll-line"></span>
   </div>
 </section>

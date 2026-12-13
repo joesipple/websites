@@ -1352,3 +1352,310 @@ body.nav-open .nav-toggle__bar:last-of-type {
     animation: none;
   }
 }
+
+/* ============================================================
+   Signature details
+   ============================================================ */
+
+/* ---------- Film grain over the whole page ---------- */
+.grain {
+  position: fixed;
+  inset: -6%;
+  z-index: 300;
+  pointer-events: none;
+  opacity: 0.045;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .grain {
+    animation: grain 9s steps(10) infinite;
+  }
+}
+
+@keyframes grain {
+  0%, 100% { transform: translate(0, 0); }
+  10% { transform: translate(-1.5%, -2%); }
+  20% { transform: translate(2%, 1%); }
+  30% { transform: translate(-1%, 2.5%); }
+  40% { transform: translate(2.5%, -1%); }
+  50% { transform: translate(-2%, 1%); }
+  60% { transform: translate(1%, -2.5%); }
+  70% { transform: translate(-2.5%, -1%); }
+  80% { transform: translate(1.5%, 2%); }
+  90% { transform: translate(-1%, -1.5%); }
+}
+
+/* ---------- Scroll progress ---------- */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  z-index: 350;
+  pointer-events: none;
+  background: linear-gradient(90deg, var(--brass-deep), var(--brass-bright));
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+}
+
+/* ---------- Hero: compass watermark ---------- */
+.hero__compass {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 142%;
+  aspect-ratio: 1;
+  translate: -50% -50%;
+  z-index: 0;
+  color: var(--brass-deep);
+  opacity: 0.16;
+  pointer-events: none;
+}
+
+.hero__portrait .portrait-frame {
+  position: relative;
+  z-index: 1;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero__compass {
+    animation: spin 240s linear infinite;
+  }
+}
+
+/* ---------- Hero: rotating seal ---------- */
+.seal {
+  position: absolute;
+  left: -3rem;
+  bottom: -2rem;
+  z-index: 2;
+  width: 9rem;
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background:
+    radial-gradient(80% 80% at 50% 18%, rgba(217, 168, 92, 0.14), transparent 60%),
+    var(--pine-950);
+  border: 1px solid rgba(217, 168, 92, 0.5);
+  box-shadow:
+    0 2px 6px rgba(15, 29, 22, 0.25),
+    0 18px 38px -18px rgba(15, 29, 22, 0.55);
+}
+
+.seal__ring {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.seal__edge {
+  fill: none;
+  stroke: rgba(217, 168, 92, 0.55);
+  stroke-width: 1.4;
+}
+
+.seal__edge--inner {
+  stroke: rgba(217, 168, 92, 0.3);
+  stroke-dasharray: 2 4;
+}
+
+.seal__text {
+  font-family: var(--font-body);
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  fill: var(--brass-bright);
+}
+
+.seal__core {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.35rem;
+  letter-spacing: 0.02em;
+  color: var(--bone);
+  font-variation-settings: "opsz" 48, "SOFT" 0, "WONK" 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .seal__ring {
+    animation: spin 44s linear infinite;
+  }
+
+  .seal:hover .seal__ring {
+    animation-duration: 10s;
+  }
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 59.99rem) {
+  .seal {
+    left: auto;
+    right: -1.2rem;
+    bottom: -1.4rem;
+    width: 7.5rem;
+  }
+}
+
+/* ---------- Hero: scroll cue ---------- */
+.hero__scroll {
+  position: absolute;
+  left: 50%;
+  bottom: 1.1rem;
+  translate: -50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.55rem;
+  color: var(--ink-soft);
+}
+
+.hero__scroll-text {
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+}
+
+.hero__scroll-line {
+  position: relative;
+  width: 1px;
+  height: 2.6rem;
+  background: var(--line);
+  overflow: hidden;
+}
+
+.hero__scroll-line::after {
+  content: "";
+  position: absolute;
+  top: -40%;
+  left: 0;
+  width: 100%;
+  height: 40%;
+  background: var(--brass);
+  animation: scroll-cue 2.2s var(--ease) infinite;
+}
+
+@keyframes scroll-cue {
+  to {
+    top: 110%;
+  }
+}
+
+@media (max-width: 59.99rem) {
+  .hero__scroll {
+    display: none;
+  }
+}
+
+/* ---------- Stats: topo contour field ---------- */
+.stats::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='700' viewBox='0 0 1200 700' fill='none' stroke='%23f4efe3' stroke-opacity='0.055'%3E%3Cellipse cx='250' cy='230' rx='210' ry='105' transform='rotate(-9 250 230)'/%3E%3Cellipse cx='250' cy='230' rx='158' ry='76' transform='rotate(-9 250 230)'/%3E%3Cellipse cx='250' cy='230' rx='106' ry='48' transform='rotate(-9 250 230)'/%3E%3Cellipse cx='250' cy='230' rx='56' ry='23' transform='rotate(-9 250 230)'/%3E%3Cellipse cx='920' cy='440' rx='240' ry='120' transform='rotate(7 920 440)'/%3E%3Cellipse cx='920' cy='440' rx='180' ry='87' transform='rotate(7 920 440)'/%3E%3Cellipse cx='920' cy='440' rx='120' ry='55' transform='rotate(7 920 440)'/%3E%3Cellipse cx='920' cy='440' rx='62' ry='26' transform='rotate(7 920 440)'/%3E%3Cpath d='M-40 560 C 180 500 340 610 560 555 S 940 470 1240 545'/%3E%3Cpath d='M-40 610 C 180 550 340 660 560 605 S 940 520 1240 595'/%3E%3Cpath d='M-40 120 C 240 60 420 170 660 115 S 1000 40 1240 105'/%3E%3C/svg%3E");
+  background-size: max(1200px, 100%) auto;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.stats .container {
+  position: relative;
+}
+
+/* ---------- About: dashed orbit ring ---------- */
+.about__portrait {
+  overflow: visible;
+}
+
+.about__portrait::before {
+  content: "";
+  position: absolute;
+  inset: -1.5rem;
+  border: 1px dashed rgba(168, 126, 63, 0.5);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.about__portrait img {
+  border-radius: 50%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .about__portrait::before {
+    animation: spin 90s linear infinite;
+  }
+}
+
+/* ---------- CTA: starburst watermark ---------- */
+.cta__star {
+  position: absolute;
+  top: 46%;
+  left: 50%;
+  translate: -50% -50%;
+  width: 36rem;
+  max-width: 90vw;
+  aspect-ratio: 1;
+  color: var(--brass-bright);
+  opacity: 0.05;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .cta__star {
+    animation: spin 300s linear infinite;
+  }
+}
+
+/* ---------- Pillar hover wash ---------- */
+.pillar::after {
+  content: "";
+  position: absolute;
+  inset: 0.2rem -1.25rem;
+  z-index: -1;
+  border-radius: 0.9rem;
+  background: rgba(236, 229, 212, 0.6);
+  opacity: 0;
+  transition: opacity 0.45s var(--ease);
+}
+
+.pillar:hover::after {
+  opacity: 1;
+}
+
+/* ---------- Button sheen sweep ---------- */
+.btn--primary,
+.btn--brass {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.btn--primary::after,
+.btn--brass::after {
+  content: "";
+  position: absolute;
+  top: -20%;
+  bottom: -20%;
+  left: -35%;
+  width: 26%;
+  z-index: 1;
+  background: linear-gradient(105deg, transparent, rgba(255, 253, 247, 0.4), transparent);
+  transform: skewX(-18deg);
+  transition: left 0.6s var(--ease);
+  pointer-events: none;
+}
+
+.btn--primary:hover::after,
+.btn--brass:hover::after {
+  left: 125%;
+}
