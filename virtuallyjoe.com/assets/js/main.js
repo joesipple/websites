@@ -494,10 +494,8 @@
       "The best way to learn a machine is to break it twice.",
       "640K ought to be enough for anybody. — someone, probably",
       "The network is down. It's always the cable.",
-      "The manual says one thing. The machine says another. The machine wins.",
-      "A ticket survives two rounds of 'have you tried rebooting.' That's where it lands.",
-      "0 = OK. 1 = exhausted. 2 = aborted. Everything is an exit code.",
-      "2,627 work units. The daemon doesn't celebrate.",
+      "0 = OK. 1 = exhausted. 2 = aborted. 3 = aborted by checkpoint.",
+      "Everything escalates to L3 eventually.",
       "The cloud is just someone else's beige tower.",
       "Follow the white rabbit."
     ];
@@ -516,7 +514,7 @@
       "joe@virtuallyjoe",
       "──────────────────",
       "NAME     joe sipple",
-      "ROLE     L3 support — the last tier",
+      "ROLE     L3 support specialist",
       "CO       service express, since 2011",
       "BASE     Howell, MI",
       "FOLDING  team 734 — 2,627 WU",
