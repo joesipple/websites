@@ -527,8 +527,9 @@ body.nav-open .nav-toggle__bar:last-of-type {
   inset: 0;
   pointer-events: none;
   background:
-    radial-gradient(42rem 30rem at 82% 8%, rgba(217, 168, 92, 0.16), transparent 65%),
-    radial-gradient(30rem 24rem at 8% 95%, rgba(42, 74, 56, 0.1), transparent 60%);
+    radial-gradient(48rem 34rem at 84% 4%, rgba(217, 168, 92, 0.24), transparent 66%),
+    radial-gradient(34rem 26rem at 6% 98%, rgba(42, 74, 56, 0.13), transparent 60%),
+    repeating-linear-gradient(90deg, transparent 0, transparent calc(25% - 1px), rgba(27, 34, 29, 0.045) calc(25% - 1px), rgba(27, 34, 29, 0.045) 25%);
 }
 
 .hero__grid {
@@ -626,17 +627,40 @@ body.nav-open .nav-toggle__bar:last-of-type {
   margin: 0;
 }
 
+/* warm glow lifted behind the subject */
+.hero__portrait::after {
+  content: "";
+  position: absolute;
+  inset: 14% -16% -8%;
+  z-index: 0;
+  pointer-events: none;
+  background: radial-gradient(58% 52% at 50% 58%, rgba(217, 168, 92, 0.3), transparent 72%);
+  filter: blur(6px);
+}
+
+/* offset brass hairline, echoed outside the frame */
+.hero__portrait::before {
+  content: "";
+  position: absolute;
+  inset: -1rem -1rem -0.6rem;
+  z-index: 1;
+  pointer-events: none;
+  border: 1px solid rgba(168, 126, 63, 0.45);
+  border-radius: 999px 999px 1.7rem 1.7rem;
+}
+
 .portrait-frame {
   position: relative;
   aspect-ratio: 2 / 3;
-  border-radius: 1.5rem;
+  border-radius: 999px 999px 1.4rem 1.4rem;
   overflow: hidden;
   background:
     radial-gradient(120% 90% at 50% 108%, rgba(217, 168, 92, 0.32), transparent 55%),
     linear-gradient(165deg, var(--pine-700) 0%, var(--pine-900) 58%, var(--pine-950) 100%);
   box-shadow:
     0 2px 6px rgba(15, 29, 22, 0.12),
-    0 30px 60px -30px rgba(15, 29, 22, 0.45);
+    0 44px 90px -36px rgba(15, 29, 22, 0.55),
+    0 24px 44px -28px rgba(15, 29, 22, 0.35);
 }
 
 .portrait-frame::after {
@@ -660,9 +684,9 @@ body.nav-open .nav-toggle__bar:last-of-type {
 
 .portrait-frame__ring {
   position: absolute;
-  inset: 0.8rem;
-  border: 1px solid rgba(244, 239, 227, 0.28);
-  border-radius: 0.7rem;
+  inset: 0.9rem;
+  border: 1px solid rgba(244, 239, 227, 0.3);
+  border-radius: 999px 999px 0.7rem 0.7rem;
   pointer-events: none;
 }
 
@@ -1408,7 +1432,7 @@ body.nav-open .nav-toggle__bar:last-of-type {
   width: 142%;
   aspect-ratio: 1;
   translate: -50% -50%;
-  z-index: 0;
+  z-index: 1;
   color: var(--brass-deep);
   opacity: 0.16;
   pointer-events: none;
@@ -1416,7 +1440,7 @@ body.nav-open .nav-toggle__bar:last-of-type {
 
 .hero__portrait .portrait-frame {
   position: relative;
-  z-index: 1;
+  z-index: 2;
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -1430,19 +1454,20 @@ body.nav-open .nav-toggle__bar:last-of-type {
   position: absolute;
   left: -3rem;
   bottom: -2rem;
-  z-index: 2;
+  z-index: 3;
   width: 9rem;
   aspect-ratio: 1;
   display: grid;
   place-items: center;
   border-radius: 50%;
   background:
-    radial-gradient(80% 80% at 50% 18%, rgba(217, 168, 92, 0.14), transparent 60%),
-    var(--pine-950);
-  border: 1px solid rgba(217, 168, 92, 0.5);
+    radial-gradient(85% 85% at 50% 14%, #fdfaf1, transparent 62%),
+    var(--bone-2);
+  border: 1px solid rgba(138, 101, 48, 0.5);
   box-shadow:
-    0 2px 6px rgba(15, 29, 22, 0.25),
-    0 18px 38px -18px rgba(15, 29, 22, 0.55);
+    0 1px 3px rgba(15, 29, 22, 0.2),
+    0 20px 40px -16px rgba(15, 29, 22, 0.5),
+    0 0 0 6px rgba(244, 239, 227, 0.12);
 }
 
 .seal__ring {
@@ -1454,12 +1479,12 @@ body.nav-open .nav-toggle__bar:last-of-type {
 
 .seal__edge {
   fill: none;
-  stroke: rgba(217, 168, 92, 0.55);
+  stroke: rgba(138, 101, 48, 0.6);
   stroke-width: 1.4;
 }
 
 .seal__edge--inner {
-  stroke: rgba(217, 168, 92, 0.3);
+  stroke: rgba(138, 101, 48, 0.35);
   stroke-dasharray: 2 4;
 }
 
@@ -1468,7 +1493,7 @@ body.nav-open .nav-toggle__bar:last-of-type {
   font-size: 11.5px;
   font-weight: 600;
   letter-spacing: 0.08em;
-  fill: var(--brass-bright);
+  fill: var(--brass-deep);
 }
 
 .seal__core {
@@ -1476,7 +1501,7 @@ body.nav-open .nav-toggle__bar:last-of-type {
   font-weight: 600;
   font-size: 1.35rem;
   letter-spacing: 0.02em;
-  color: var(--bone);
+  color: var(--pine-900);
   font-variation-settings: "opsz" 48, "SOFT" 0, "WONK" 0;
 }
 
