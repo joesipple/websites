@@ -1,45 +1,36 @@
 # Pieter D. Winne
 
-**pieterwinne.com** — the home of a U.S. Army Ranger veteran, Certified
-EOS Implementer®, and the coach Southeast Michigan's leadership teams call
-when effort has outrun clarity.
+pieterwinne.com — the site of Pieter D. Winne: teacher, coach,
+facilitator, U.S. Army Ranger veteran, and Certified EOS Implementer®
+based in Marine City, Michigan.
 
-Loyal, hard-working teams don't need more effort. They need clarity.
-Pieter helps them turn effort into growth — without losing the heart that
-makes them who they are.
+He helps leadership teams turn effort into clarity and growth, with
+sessions hosted at Winne Acres Convention Center and teams served across
+Southeast Michigan — Sterling Heights, Detroit, and everywhere in between.
 
 ## The record
 
-- **50+** leadership teams partnered with · **400+** sessions facilitated
-- Grew one company from **$25M to $130M** in nine years
-- **75th Ranger Regiment**, U.S. Army — where the standard was set:
-  prepare thoroughly, aim high, leave no doubt on the objective
-- Certified EOS Implementer® — the system behind 30,000+ companies worldwide
+- 50+ leadership teams partnered with
+- 400+ sessions facilitated
+- Grew one company from $25M to $130M in nine years
+- 75th Ranger Regiment, U.S. Army
+- Certified EOS Implementer® — EOS® powers 30,000+ companies worldwide
 
-## The work
+## The system
 
-Leadership teams get everything out of EOS® that it promises, focused on
-three outcomes:
+Work with a leadership team on three outcomes:
 
-- **Vision** — the whole team 100% on the same page about where the
+- **Vision** — the whole team on the same page about where the
   organization is going and how it gets there.
-- **Traction®** — the discipline to execute quarter after quarter, not
-  just at kickoff.
-- **Healthy** — smart, busy people become a cohesive team that resolves
-  conflict and carries weight together.
+- **Traction®** — the discipline to execute quarter after quarter.
+- **Healthy** — a team that resolves conflict and carries weight together.
 
-Sessions are hosted at **Winne Acres Convention Center** in Marine City,
-with teams served throughout Southeast Michigan — Sterling Heights,
-Detroit, and everywhere in between.
+## Starting
 
-## The offer
+A 15-minute call. If it's a fit, Pieter runs the team through a free
+90-minute session.
 
-A **15-minute call**. If Pieter can help, he'll personally run your team
-through a **free 90-minute session** — no pressure, just a real
-conversation about what healthy and strong can look like.
-
-**[calendly.com/pieterwinne](https://calendly.com/pieterwinne)** ·
-pieter.winne@eosworldwide.com · 810-280-3351
+calendly.com/pieterwinne · pieter.winne@eosworldwide.com · 810-280-3351
 
 ---
 
