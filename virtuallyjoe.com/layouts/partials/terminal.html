@@ -1,0 +1,18 @@
+{{/* the shell — full-screen CRT overlay, opened from nav / hero / ` key */}}
+<div class="shell" id="shell" role="dialog" aria-modal="true" aria-label="virtually joe shell" hidden>
+  <div class="term" id="term">
+    <div class="win-bar">
+      <span class="win-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="win-title">joe@virtuallyjoe — /dev/tty1</span>
+      <span class="win-meta win-hint">ESC TO CLOSE</span>
+      <button class="term-close" id="termClose" type="button" aria-label="close shell">[×]</button>
+    </div>
+    <div class="term-body" id="termBody">
+      <div class="term-out" id="termOut" aria-live="polite"></div>
+      <div class="term-inputline" id="termLine">
+        <label class="term-prompt" for="termInput">joe@virtuallyjoe:~$&nbsp;</label>
+        <input class="term-input" id="termInput" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="shell command input">
+      </div>
+    </div>
+  </div>
+</div>

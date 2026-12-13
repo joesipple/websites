@@ -1,0 +1,12 @@
+{{ define "main" }}
+<article class="post">
+  <div class="post-head">
+    <a class="post-back" href="{{ "/" | relURL }}">cd ..</a>
+    <h1 class="post-title">{{ .Title }}</h1>
+    {{ with .Date }}<p class="post-date">{{ .Format "2006.01.02" }}</p>{{ end }}
+  </div>
+  <div class="post-body">
+    {{ .Content }}
+  </div>
+</article>
+{{ end }}

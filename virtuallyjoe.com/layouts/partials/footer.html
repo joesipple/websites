@@ -1,0 +1,23 @@
+<footer class="site-footer">
+  {{ partial "marquee.html" . }}
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <p class="footer-logo">VIRTUALLY JOE</p>
+        <p class="footer-note">a playground on the net.<br>if the signal drops, it's the cable.</p>
+      </div>
+      <div class="footer-contact">
+        <p class="footer-label">// CONTACT</p>
+        <a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a>
+        <a href="{{ site.Params.github }}" rel="me">{{ site.Params.github | replaceRE "^https?://" "" }}</a>
+        <p class="footer-label footer-label-gap">// FREQ</p>
+        <p class="footer-freq">80 columns. 60&nbsp;Hz. No carrier lost.</p>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <span>© 1987–2026 JOE — ALL SIGNALS RESERVED</span>
+      <span class="footer-visits">VISITORS <b id="visits">000000</b></span>
+      <span>BUILT WITH HUGO ✦ POWERED BY PHOSPHOR</span>
+    </div>
+  </div>
+</footer>

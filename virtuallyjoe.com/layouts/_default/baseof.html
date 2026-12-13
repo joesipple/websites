@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="p3">
+<head>
+  {{ partial "head.html" . }}
+</head>
+<body class="{{ .Kind }}">
+  <a class="skip-link" href="#main">skip to content</a>
+  {{ if .IsHome }}{{ partial "boot.html" . }}{{ end }}
+  {{ partial "crt.html" . }}
+  {{ partial "header.html" . }}
+  <main id="main">
+    {{ block "main" . }}{{ end }}
+  </main>
+  {{ partial "footer.html" . }}
+  {{ partial "terminal.html" . }}
+  {{ block "scripts" . }}
+    {{ with resources.Get "js/main.js" | minify | fingerprint }}
+    <script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" crossorigin="anonymous" defer></script>
+    {{ end }}
+  {{ end }}
+</body>
+</html>

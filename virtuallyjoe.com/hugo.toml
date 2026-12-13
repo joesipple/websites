@@ -1,0 +1,16 @@
+baseURL = "https://virtuallyjoe.com/"
+locale = "en-us"
+title = "Virtually Joe"
+disableHugoGeneratorInject = true
+disableKinds = ["taxonomy", "term"]
+enableRobotsTXT = true
+
+[params]
+  author = "Joe"
+  tagline = "a playground on the net"
+  description = "Joe's playground on the net — a personal site built like a CRT terminal. Tinkering with machines since 1987."
+  email = "joe@virtuallyjoe.com"
+  github = "https://github.com/virtuallyjoe"
+  since = 1987
+
+[taxonomies]
