@@ -1,6 +1,15 @@
 {{ $s := hugo.Data.site }}
 {{ $p := $s.pillars }}
 <section class="pillars section" id="approach">
+  <svg class="pillars__medallion" viewBox="0 0 400 400" aria-hidden="true">
+    <g fill="none" stroke="currentColor" stroke-width="2">
+      <circle cx="200" cy="200" r="192"/>
+      <circle cx="200" cy="200" r="150" stroke-dasharray="3 7"/>
+    </g>
+    <path d="M200 26 L214 186 L374 200 L214 214 L200 374 L186 214 L26 200 L186 186 Z" fill="currentColor"/>
+    <path d="M200 92 L208 192 L308 200 L208 208 L200 308 L192 208 L92 200 L192 192 Z" fill="currentColor" opacity=".55" transform="rotate(45 200 200)"/>
+  </svg>
+
   <div class="container pillars__grid">
 
     <div class="pillars__aside">
