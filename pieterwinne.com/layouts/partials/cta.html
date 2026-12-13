@@ -2,6 +2,10 @@
 {{ $c := $s.contact }}
 <section class="cta section" id="contact">
   <div class="cta__backdrop" aria-hidden="true"></div>
+  <svg class="cta__star" viewBox="0 0 200 200" aria-hidden="true">
+    <path d="M100 0 L107 93 L200 100 L107 107 L100 200 L93 107 L0 100 L93 93 Z" fill="currentColor"/>
+    <path d="M100 34 L104 96 L166 100 L104 104 L100 166 L96 104 L34 100 L96 96 Z" fill="currentColor" opacity=".6" transform="rotate(45 100 100)"/>
+  </svg>
   <div class="container cta__inner">
     <p class="label label--light reveal">{{ $c.label }}</p>
     <h2 class="cta__heading reveal" style="--d:.08s">{{ $c.heading_html | safeHTML }}</h2>
