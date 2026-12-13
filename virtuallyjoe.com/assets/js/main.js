@@ -66,6 +66,7 @@
     "VIDEO ........... CRT / PHOSPHOR ..... OK",
     "AUDIO ........... SOUND BLASTER 16 ... OK",
     "SPEAKERS ........ TWO, ONE CRACKLING . OK",
+    "TAPE0 ........... IBM 6252 .......... READY",
     "DETECTING ....... CURIOSITY ......... FOUND",
     "MOUNTING ........ /dev/motd .......... OK",
     "LOADING ......... nostalgia.ko ....... OK",
@@ -488,9 +489,11 @@
       "The best way to learn a machine is to break it twice.",
       "640K ought to be enough for anybody. — someone, probably",
       "The network is down. It's always the cable.",
-      "There are two hard things: cache invalidation and naming things.",
+      "The manual says one thing. The machine says another. The machine wins.",
+      "A ticket survives two rounds of 'have you tried rebooting.' That's where it lands.",
+      "0 = OK. 1 = exhausted. 2 = aborted. Everything is an exit code.",
+      "2,627 work units. The daemon doesn't celebrate.",
       "The cloud is just someone else's beige tower.",
-      "Every capacitor has a story. Most of them are about heat.",
       "Follow the white rabbit."
     ];
 
@@ -507,36 +510,38 @@
     var NEO_INFO = [
       "joe@virtuallyjoe",
       "──────────────────",
-      "OS      Curiosity Linux 9x",
-      "HOST    Beige Tower",
-      "KERNEL  hand-soldered 0.94b",
-      "UPTIME  " + uptimeString(),
-      "SHELL   bash (this one)",
-      "RES     80×25",
-      "DE      Phosphor",
-      "CPU     486DX2 @ 66MHz",
-      "MEM     640K"
+      "NAME     joe sipple",
+      "ROLE     L3 support — the last tier",
+      "CO       service express, since 2011",
+      "BASE     Howell, MI",
+      "FOLDING  team 734 — 2,627 WU",
+      "UPTIME   " + uptimeString(),
+      "SHELL    bash (this one)",
+      "DE       Phosphor"
     ];
 
     var FILESYSTEM = {
       whoami: [
-        "joe — human. tinkerer.",
+        "joe sipple — L3 support specialist.",
+        "service express, 2011–present: IBM servers,",
+        "mainframes, tape libraries, managed storage.",
+        "",
         "born 1987. first computer, 1994.",
-        "this site is the playground.",
+        "folding@home: team 734, 2,627 WU.",
         "",
         "→ /whoami above, or `cat transmissions`"
       ],
       tinkering: [
-        "MOD-01  THE LAB         ● ONLINE     — a closet that thinks it's a datacenter",
-        "MOD-02  THE SHELF       ● IDLE       — beige boxes, 1991–2004",
-        "MOD-03  THE BENCH       ● WARM       — soldering, recapping, repairs",
-        "MOD-04  THE AIRWAVES    ● SCANNING   — 24MHz–1.7GHz, mode: listening",
+        "MOD-01  FOLDING@HOME    ● FOLDING    — team 734, 16.8M points",
+        "MOD-02  STATUS CODES    ● WARM       — 0 = OK/cracked",
+        "MOD-03  THE MANUALS     ● IDLE       — 6252 · 5075 · SC 5.5",
+        "MOD-04  GITHUB          ● ONLINE     — joesipple, 1 repo",
         "MOD-05  UNASSIGNED      ● RESERVED   — awaiting expansion"
       ],
       transmissions: [
-        "2026.11.30  Rebuilding the lab rack, part 3: it beeps now",
-        "2026.09.14  A beige tower wakes up",
-        "2026.06.02  Hello, world. Again."
+        "2026.12.13  The domain finally points at something",
+        "2026.12.04  2,627",
+        "2026.08.17  A 1970s manual on the internet"
       ],
       motd: [function () { return ["MOTD", "──────────────", FORTUNES[(Math.random() * FORTUNES.length) | 0]]; }],
       ".secrets": [
@@ -656,7 +661,7 @@
     };
 
     var siteEmail = (document.body.getAttribute("data-email")) || "joe@virtuallyjoe.com";
-    var siteGithub = "github.com/virtuallyjoe";
+    var siteGithub = (document.body.getAttribute("data-github")) || "github.com/joesipple";
 
     function print(lines) {
       if (!lines || !lines.length) return;

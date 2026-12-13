@@ -3,7 +3,7 @@
 <head>
   {{ partial "head.html" . }}
 </head>
-<body class="{{ .Kind }}">
+<body class="{{ .Kind }}" data-email="{{ site.Params.email }}" data-github="{{ site.Params.github | replaceRE "^https?://" "" }}">
   <a class="skip-link" href="#main">skip to content</a>
   {{ if .IsHome }}{{ partial "boot.html" . }}{{ end }}
   {{ partial "crt.html" . }}

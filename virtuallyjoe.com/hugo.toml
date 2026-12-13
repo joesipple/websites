@@ -6,11 +6,12 @@ disableKinds = ["taxonomy", "term"]
 enableRobotsTXT = true
 
 [params]
-  author = "Joe"
+  author = "Joe Sipple"
   tagline = "a playground on the net"
-  description = "Joe's playground on the net — a personal site built like a CRT terminal. Tinkering with machines since 1987."
+  description = "Joe Sipple — L3 support specialist, Folding Frog, tinkerer since 1994. A playground on the net, built like a CRT terminal."
   email = "joe@virtuallyjoe.com"
-  github = "https://github.com/virtuallyjoe"
+  github = "https://github.com/joesipple"
+  linkedin = "https://www.linkedin.com/in/joesipple"
   since = 1987
 
 [taxonomies]
