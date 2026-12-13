@@ -4,6 +4,9 @@ public/
 .hugo_build.lock
 .hugo_stats.json
 
+# --- preview screenshots ---
+.shots/
+
 # --- Hugo modules (if any site uses Hugo Modules) ---
 hugo_modules.json
 
