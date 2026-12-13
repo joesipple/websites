@@ -43,16 +43,15 @@
         <path d="M200 118 L206 194 L282 200 L206 206 L200 282 L194 206 L118 200 L194 194 Z" fill="currentColor" opacity=".3" transform="rotate(45 200 200)"/>
       </svg>
 
-      <div class="portrait-frame">
-        {{ with resources.Get $h.portrait.image }}
-          {{ $img := .Resize "684x webp q85" }}
-          <img class="portrait-frame__img"
-               src="{{ $img.RelPermalink }}"
-               width="{{ $img.Width }}" height="{{ $img.Height }}"
-               alt="Pieter D. Winne — Certified EOS Implementer and leadership coach" fetchpriority="high">
-        {{ end }}
-        <span class="portrait-frame__ring" aria-hidden="true"></span>
-      </div>
+      <span class="hero__glow" aria-hidden="true"></span>
+
+      {{ with resources.Get $h.portrait.image }}
+        {{ $img := .Resize "684x webp q85" }}
+        <img class="hero__img"
+             src="{{ $img.RelPermalink }}"
+             width="{{ $img.Width }}" height="{{ $img.Height }}"
+             alt="Pieter D. Winne — Certified EOS Implementer and leadership coach" fetchpriority="high">
+      {{ end }}
 
       <div class="seal" aria-hidden="true">
         <svg class="seal__ring" viewBox="0 0 200 200">

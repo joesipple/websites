@@ -346,6 +346,24 @@ body.nav-open .site-header {
   gap: 1.5rem;
 }
 
+/* at the very top the header sits on the dark hero — light type */
+.site-header:not(.is-scrolled) .brand__name,
+.site-header:not(.is-scrolled) .site-nav__link {
+  color: var(--bone);
+}
+
+.site-header:not(.is-scrolled) .brand__tag {
+  color: rgba(244, 239, 227, 0.6);
+}
+
+.site-header:not(.is-scrolled) .nav-toggle {
+  border-color: rgba(244, 239, 227, 0.3);
+}
+
+.site-header:not(.is-scrolled) .nav-toggle__bar {
+  background: var(--bone);
+}
+
 .brand {
   display: inline-flex;
   align-items: center;
@@ -465,6 +483,12 @@ body.nav-open .nav-toggle__bar:last-of-type {
     display: flex;
   }
 
+  /* the mobile nav panel is always bone — keep its links ink even
+     while the header itself sits on the dark hero */
+  .site-header:not(.is-scrolled) .site-nav__link {
+    color: var(--ink);
+  }
+
   .site-nav {
     position: fixed;
     top: var(--header-h);
@@ -517,9 +541,18 @@ body.nav-open .nav-toggle__bar:last-of-type {
 /* ---------- Hero ---------- */
 .hero {
   position: relative;
-  padding-top: calc(var(--header-h) + clamp(2.5rem, 6vw, 5rem));
-  padding-bottom: clamp(3.5rem, 7vw, 6.5rem);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 100svh;
+  padding-top: calc(var(--header-h) + clamp(2rem, 5vw, 4rem));
+  padding-bottom: clamp(3.5rem, 7vw, 6rem);
   overflow: hidden;
+  background:
+    radial-gradient(64rem 46rem at 88% -12%, rgba(217, 168, 92, 0.16), transparent 65%),
+    radial-gradient(48rem 36rem at -8% 110%, rgba(42, 74, 56, 0.5), transparent 62%),
+    linear-gradient(168deg, var(--pine-900) 0%, var(--pine-950) 70%);
+  color: var(--bone);
 }
 
 .hero__backdrop {
@@ -527,9 +560,7 @@ body.nav-open .nav-toggle__bar:last-of-type {
   inset: 0;
   pointer-events: none;
   background:
-    radial-gradient(48rem 34rem at 84% 4%, rgba(217, 168, 92, 0.24), transparent 66%),
-    radial-gradient(34rem 26rem at 6% 98%, rgba(42, 74, 56, 0.13), transparent 60%),
-    repeating-linear-gradient(90deg, transparent 0, transparent calc(25% - 1px), rgba(27, 34, 29, 0.045) calc(25% - 1px), rgba(27, 34, 29, 0.045) 25%);
+    repeating-linear-gradient(90deg, transparent 0, transparent calc(25% - 1px), rgba(244, 239, 227, 0.035) calc(25% - 1px), rgba(244, 239, 227, 0.035) 25%);
 }
 
 .hero__grid {
@@ -548,14 +579,14 @@ body.nav-open .nav-toggle__bar:last-of-type {
   font-weight: 700;
   letter-spacing: 0.2em;
   text-transform: uppercase;
-  color: var(--brass-deep);
+  color: var(--brass-bright);
   margin-bottom: 1.6rem;
 }
 
 .kicker__rule {
   width: 2.6rem;
   height: 2px;
-  background: var(--brass);
+  background: var(--brass-bright);
   flex: none;
 }
 
@@ -563,23 +594,24 @@ body.nav-open .nav-toggle__bar:last-of-type {
   font-family: var(--font-display);
   font-optical-sizing: auto;
   font-weight: 520;
-  font-size: clamp(2.4rem, 4.4vw, 3.8rem);
-  line-height: 1.05;
+  font-size: clamp(2.6rem, 5vw, 4.3rem);
+  line-height: 1.04;
   letter-spacing: -0.02em;
   text-wrap: balance;
   max-width: 20ch;
+  color: var(--bone);
 }
 
 .hero__title em {
   font-style: italic;
-  color: var(--brass-deep);
+  color: var(--brass-bright);
 }
 
 .hero__lead {
   margin-top: 1.6rem;
   font-size: clamp(1.02rem, 1.4vw, 1.15rem);
   line-height: 1.7;
-  color: var(--ink-soft);
+  color: rgba(244, 239, 227, 0.72);
   max-width: 34rem;
 }
 
@@ -602,12 +634,12 @@ body.nav-open .nav-toggle__bar:last-of-type {
   align-items: center;
   gap: 0.5em;
   padding: 0.42rem 0.95rem;
-  border: 1px solid var(--line);
+  border: 1px solid rgba(244, 239, 227, 0.22);
   border-radius: 999px;
-  background: rgba(236, 229, 212, 0.55);
+  background: rgba(244, 239, 227, 0.05);
   font-size: 0.8rem;
   font-weight: 500;
-  color: var(--ink-soft);
+  color: rgba(244, 239, 227, 0.75);
 }
 
 .chip::before {
@@ -615,79 +647,46 @@ body.nav-open .nav-toggle__bar:last-of-type {
   width: 0.42rem;
   height: 0.42rem;
   border-radius: 50%;
-  background: var(--brass);
+  background: var(--brass-bright);
   flex: none;
 }
 
-/* hero portrait */
+/* ghost CTA on the dark hero */
+.hero .btn--ghost {
+  border-color: rgba(244, 239, 227, 0.35);
+  color: var(--bone);
+}
+
+.hero .btn--ghost:hover {
+  border-color: var(--bone);
+}
+
+/* hero portrait — no frame, emerges from the dark */
 .hero__portrait {
   position: relative;
   justify-self: end;
-  width: min(100%, 25rem);
+  width: min(100%, 26rem);
   margin: 0;
 }
 
-/* warm glow lifted behind the subject */
-.hero__portrait::after {
-  content: "";
+.hero__glow {
   position: absolute;
-  inset: 14% -16% -8%;
+  inset: 4% -18% -6%;
   z-index: 0;
   pointer-events: none;
-  background: radial-gradient(58% 52% at 50% 58%, rgba(217, 168, 92, 0.3), transparent 72%);
-  filter: blur(6px);
+  background: radial-gradient(54% 50% at 50% 54%, rgba(217, 168, 92, 0.26), transparent 72%);
+  filter: blur(10px);
 }
 
-/* offset brass hairline, echoed outside the frame */
-.hero__portrait::before {
-  content: "";
-  position: absolute;
-  inset: -1rem -1rem -0.6rem;
-  z-index: 1;
-  pointer-events: none;
-  border: 1px solid rgba(168, 126, 63, 0.45);
-  border-radius: 999px 999px 1.7rem 1.7rem;
-}
-
-.portrait-frame {
+.hero__img {
   position: relative;
-  aspect-ratio: 2 / 3;
-  border-radius: 999px 999px 1.4rem 1.4rem;
-  overflow: hidden;
-  background:
-    radial-gradient(120% 90% at 50% 108%, rgba(217, 168, 92, 0.32), transparent 55%),
-    linear-gradient(165deg, var(--pine-700) 0%, var(--pine-900) 58%, var(--pine-950) 100%);
-  box-shadow:
-    0 2px 6px rgba(15, 29, 22, 0.12),
-    0 44px 90px -36px rgba(15, 29, 22, 0.55),
-    0 24px 44px -28px rgba(15, 29, 22, 0.35);
-}
-
-.portrait-frame::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  opacity: 0.05;
-  mix-blend-mode: overlay;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
-}
-
-.portrait-frame__img {
-  position: absolute;
-  inset: 0;
+  z-index: 2;
+  display: block;
   width: 100%;
-  height: 100%;
-  object-fit: contain;
-  object-position: bottom center;
-}
-
-.portrait-frame__ring {
-  position: absolute;
-  inset: 0.9rem;
-  border: 1px solid rgba(244, 239, 227, 0.3);
-  border-radius: 999px 999px 0.7rem 0.7rem;
-  pointer-events: none;
+  height: auto;
+  filter: drop-shadow(0 34px 60px rgba(4, 10, 7, 0.55));
+  -webkit-mask-image: linear-gradient(180deg, #000 82%, transparent 98%);
+  mask-image: linear-gradient(180deg, #000 82%, transparent 98%);
 }
 
 @media (max-width: 59.99rem) {
@@ -702,11 +701,13 @@ body.nav-open .nav-toggle__bar:last-of-type {
   }
 }
 
-/* ---------- Marquee ---------- */
+/* ---------- Marquee — gilded strip between hero and page ---------- */
 .marquee {
-  background: var(--pine-950);
-  color: var(--bone);
-  border-block: 1px solid rgba(217, 168, 92, 0.25);
+  background:
+    linear-gradient(180deg, rgba(253, 250, 241, 0.35), transparent 42%),
+    linear-gradient(90deg, var(--brass-deep), var(--brass) 30%, #e0b06a 55%, var(--brass-deep));
+  color: var(--pine-950);
+  border-block: 1px solid rgba(138, 101, 48, 0.65);
   padding-block: 1.05rem;
   overflow: hidden;
 }
@@ -735,7 +736,7 @@ body.nav-open .nav-toggle__bar:last-of-type {
 }
 
 .marquee__star {
-  color: var(--brass-bright);
+  color: rgba(15, 29, 22, 0.55);
   font-size: 0.8rem;
 }
 
@@ -1500,18 +1501,13 @@ body.nav-open .nav-toggle__bar:last-of-type {
   position: absolute;
   top: 50%;
   left: 50%;
-  width: 142%;
+  width: 150%;
   aspect-ratio: 1;
   translate: -50% -50%;
   z-index: 1;
-  color: var(--brass-deep);
-  opacity: 0.16;
+  color: var(--brass-bright);
+  opacity: 0.11;
   pointer-events: none;
-}
-
-.hero__portrait .portrait-frame {
-  position: relative;
-  z-index: 2;
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -1524,7 +1520,7 @@ body.nav-open .nav-toggle__bar:last-of-type {
 .seal {
   position: absolute;
   left: -3rem;
-  bottom: -2rem;
+  bottom: 1rem;
   z-index: 3;
   width: 9rem;
   aspect-ratio: 1;
@@ -1536,9 +1532,9 @@ body.nav-open .nav-toggle__bar:last-of-type {
     var(--bone-2);
   border: 1px solid rgba(138, 101, 48, 0.5);
   box-shadow:
-    0 1px 3px rgba(15, 29, 22, 0.2),
-    0 20px 40px -16px rgba(15, 29, 22, 0.5),
-    0 0 0 6px rgba(244, 239, 227, 0.12);
+    0 1px 3px rgba(4, 10, 7, 0.35),
+    0 22px 44px -16px rgba(4, 10, 7, 0.65),
+    0 0 0 6px rgba(244, 239, 227, 0.08);
 }
 
 .seal__ring {
