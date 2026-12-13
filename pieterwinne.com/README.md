@@ -1,46 +1,50 @@
-# Pieter D. Winne — pieterwinne.com
+# Pieter D. Winne
 
-**Teacher. Coach. Facilitator.**
-
-A one-page home for Pieter Winne — U.S. Army Ranger veteran, Certified
-EOS Implementer®, and the man Southeast Michigan's leadership teams call
+**pieterwinne.com** — the home of a U.S. Army Ranger veteran, Certified
+EOS Implementer®, and the coach Southeast Michigan's leadership teams call
 when effort has outrun clarity.
 
-> *I've trained leaders from the field to the Fortune 100.*
+Loyal, hard-working teams don't need more effort. They need clarity.
+Pieter helps them turn effort into growth — without losing the heart that
+makes them who they are.
 
-## The idea
+## The record
 
-Ranger precision, human heart. The site is built like a field briefing
-that happens to be beautiful: deep pine, warm bone, and brass; the
-weight of a heritage editorial; a rotating certification seal on the
-portrait; a compass rose turning quietly behind it. Every section earns
-its place — a promise, a system, proof, a story, and an invitation.
+- **50+** leadership teams partnered with · **400+** sessions facilitated
+- Grew one company from **$25M to $130M** in nine years
+- **75th Ranger Regiment**, U.S. Army — where the standard was set:
+  prepare thoroughly, aim high, leave no doubt on the objective
+- Certified EOS Implementer® — the system behind 30,000+ companies worldwide
 
-## The walk-through
+## The work
 
-- **The Hero** — an arched portrait in pine, framed in brass, sealed
-  with a spinning mark of certification.
-- **The Marquee** — Vision. Traction®. Healthy. Accountability.
-  Momentum. It never stops, which is rather the point.
-- **The Approach** — three outcomes, one simple system, on parchment
-  ruled like graph paper with a medallion rising out of the corner.
-- **The Record** — 50+ teams, 400+ sessions, $25M → $130M, counted up
-  over a field-map of contour lines.
-- **The Story** — Ranger → corporate America → $130M → EOS®, told in
-  four beats beside a portrait and the lessons learned along the way.
-- **The Invitation** — a 15-minute call, a free 90-minute session, and
-  no pressure. Just a real conversation.
+Leadership teams get everything out of EOS® that it promises, focused on
+three outcomes:
 
-## Under the hood
+- **Vision** — the whole team 100% on the same page about where the
+  organization is going and how it gets there.
+- **Traction®** — the discipline to execute quarter after quarter, not
+  just at kickoff.
+- **Healthy** — smart, busy people become a cohesive team that resolves
+  conflict and carries weight together.
 
-Hugo, no theme, no dependencies — one stylesheet, a few hundred lines
-of vanilla JS, and Fraunces & Archivo. All the words live in
-`data/site.yaml`; the look lives in `assets/css/main.css`.
+Sessions are hosted at **Winne Acres Convention Center** in Marine City,
+with teams served throughout Southeast Michigan — Sterling Heights,
+Detroit, and everywhere in between.
 
-```sh
-hugo server        # develop → http://localhost:1313
-hugo build --minify --cleanDestinationDir --gc   # build → public/
-```
+## The offer
+
+A **15-minute call**. If Pieter can help, he'll personally run your team
+through a **free 90-minute session** — no pressure, just a real
+conversation about what healthy and strong can look like.
+
+**[calendly.com/pieterwinne](https://calendly.com/pieterwinne)** ·
+pieter.winne@eosworldwide.com · 810-280-3351
+
+---
+
+Service-Disabled Veteran-Owned Small Business.
 
 *EOS®, Entrepreneurial Operating System®, and Traction® are registered
-trademarks of EOS Worldwide, LLC.*
+trademarks of EOS Worldwide, LLC. This site is independent of and not
+endorsed by EOS Worldwide.*
