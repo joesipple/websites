@@ -80,6 +80,10 @@
   function initBoot() {
     var boot = $("#boot");
     if (!boot) return;
+    /* once per browser — the POST is a first-visit thing */
+    try {
+      if (localStorage.getItem("vj-booted") === "1") return;
+    } catch (e) {}
     var log = $("#bootLog");
     var prompt = $("#bootPrompt");
     var phase = "typing"; /* typing → ready → gone */
@@ -90,6 +94,7 @@
     function enter() {
       if (phase !== "ready") return;
       phase = "gone";
+      try { localStorage.setItem("vj-booted", "1"); } catch (e) {}
       beep(660, 0.07, 0.02);
       boot.classList.add("done");
       document.body.style.overflow = "";

@@ -21,7 +21,7 @@ layouts/
   404.html           SIGNAL LOST
   partials/
     head.html        meta, fonts, CRT-safe theme boot script
-    boot.html        POST sequence overlay
+    boot.html        POST sequence overlay — once per browser
     crt.html         the glass: scanlines, roll band, grain, vignette, flicker
     header.html      prompt-brand nav + P1/P3 and SND toggles
     hero.html        tty window, glitch title, matrix rain canvas, stats
