@@ -5,7 +5,7 @@
 <div class="key-window" aria-label="public key">
   <div class="win-bar">
     <span class="win-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-    <span class="win-title">joe@virtuallyjoe — joesipple_public.pem</span>
+    <span class="win-title">joe@virtuallyjoe — pubkey</span>
     <span class="win-meta">PUBLIC</span>
   </div>
   <pre class="key-body" id="pubkey">{{ printf "-----BEGIN PUBLIC KEY-----\n%s\n-----END PUBLIC KEY-----" (delimit (findRE ".{1,64}" $k.body) "\n") | safeHTML }}</pre>

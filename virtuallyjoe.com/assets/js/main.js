@@ -591,7 +591,7 @@
           ["", "drwxr-xr-x  joe  transmissions/"],
           ["", "drwxr-xr-x  joe  shell/"],
           ["t-dim", "-rw-r--r--  joe  motd"],
-          ["t-dim", "-rw-r--r--  joe  joesipple_public.pem"],
+          ["t-dim", "-rw-r--r--  joe  pubkey.pem"],
           ["t-dim", "-rw-------  joe  .secrets"]
         ];
       },
