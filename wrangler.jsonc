@@ -1,0 +1,12 @@
+// Deploy config for pieterwinne — the single source of truth for both
+// deploys. Cloudflare Workers Builds runs `npx wrangler deploy --config
+// wrangler.jsonc` from the repo root, so the file lives here and points
+// at the site's output. Locally it works too: from pieterwinne.com/,
+// bare `npx wrangler deploy` walks up and finds this config.
+{
+  "name": "pieterwinne",
+  "compatibility_date": "2026-12-04",
+  "assets": {
+    "directory": "./pieterwinne.com/public"
+  }
+}
