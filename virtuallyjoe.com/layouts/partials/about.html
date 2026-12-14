@@ -32,4 +32,9 @@
       </dl>
     </aside>
   </div>
+  <div class="key-block">
+    <p class="motd">$ cat ~/.ssh/joesipple_public.pem</p>
+    {{ partial "identity.html" . }}
+    <p class="key-note">Public key, on the record: ML-KEM-1024 per FIPS&nbsp;203 — the post-quantum kind. The matching private key never leaves the laptop.</p>
+  </div>
 </section>

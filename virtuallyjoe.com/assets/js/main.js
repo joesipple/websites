@@ -518,6 +518,7 @@
       "CO       service express, since 2011",
       "BASE     Howell, MI",
       "FOLDING  team 734 — 2,627 WU",
+      "PKEY     ML-KEM-1024 (FIPS 203)",
       "UPTIME   " + uptimeString(),
       "SHELL    bash (this one)",
       "DE       Phosphor"
@@ -546,6 +547,10 @@
         "2026.12.04  2,627",
         "2026.08.17  A 1970s manual on the internet"
       ],
+      pubkey: [function () {
+        var pre = document.getElementById("pubkey");
+        return pre ? pre.textContent.split("\n") : ["(no key on this page)"];
+      }],
       motd: [function () { return ["MOTD", "──────────────", FORTUNES[(Math.random() * FORTUNES.length) | 0]]; }],
       ".secrets": [
         "the good stuff.",
@@ -559,7 +564,8 @@
           ["t-ph", "AVAILABLE COMMANDS"],
           ["", "  whoami               about joe"],
           ["", "  ls                   list the home directory"],
-          ["", "  cat FILE             whoami | tinkering | transmissions | motd | .secrets"],
+          ["", "  cat FILE             whoami | tinkering | pubkey | motd |"],
+          ["", "                       transmissions | .secrets"],
           ["", "  neofetch             system printout"],
           ["", "  fortune              a fortune"],
           ["", "  uptime               time since 1987"],
@@ -585,6 +591,7 @@
           ["", "drwxr-xr-x  joe  transmissions/"],
           ["", "drwxr-xr-x  joe  shell/"],
           ["t-dim", "-rw-r--r--  joe  motd"],
+          ["t-dim", "-rw-r--r--  joe  joesipple_public.pem"],
           ["t-dim", "-rw-------  joe  .secrets"]
         ];
       },
@@ -747,6 +754,38 @@
       soundOn = !soundOn;
       btn.textContent = "SND:" + (soundOn ? "ON" : "OFF");
       beep(1200, 0.05);
+    });
+  })();
+
+  /* the public key block: copy the whole PEM to the clipboard */
+  (function initKey() {
+    var btn = document.querySelector("[data-copy-key]");
+    var pre = document.getElementById("pubkey");
+    if (!btn || !pre) return;
+    btn.addEventListener("click", function () {
+      var text = pre.textContent;
+      function done() {
+        btn.textContent = "COPIED";
+        beep(660, 0.06, 0.03);
+        window.setTimeout(function () { btn.textContent = "COPY"; }, 1600);
+      }
+      function fallback() {
+        var ta = document.createElement("textarea");
+        ta.value = text;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand("copy"); } catch (e) {}
+        document.body.removeChild(ta);
+        done();
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done, fallback);
+      } else {
+        fallback();
+      }
     });
   })();
 

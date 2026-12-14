@@ -721,6 +721,71 @@ body.rabbit .glitch::after { animation-duration: 0.7s; }
 .spec dt { color: var(--ph-dim); letter-spacing: 0.1em; }
 .spec dd { margin: 0; color: var(--tx); text-align: right; }
 
+/* the public key, on the record */
+.key-block { margin-top: clamp(2.5rem, 6vw, 4rem); }
+.key-block .motd { margin-bottom: 0.8rem; }
+.key-window {
+  border: 1px solid var(--line);
+  background: var(--bg-2);
+  box-shadow:
+    0 0 0 1px rgba(0, 0, 0, 0.6),
+    0 0 40px rgba(0, 0, 0, 0.55);
+}
+.key-body {
+  margin: 0;
+  padding: 1.2rem 1.35rem;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  line-height: 1.55;
+  color: var(--ph);
+  text-shadow: var(--glow-soft);
+  overflow-x: auto;
+}
+.key-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem 1.1rem;
+  padding: 0.75rem 1.35rem;
+  border-top: 1px dashed var(--line-soft);
+  font-size: 11.5px;
+}
+.key-tag {
+  border: 1px solid var(--line-soft);
+  padding: 0.18rem 0.55rem;
+  letter-spacing: 0.1em;
+  color: var(--ph-dim);
+}
+.key-fp { color: var(--tx-dim); letter-spacing: 0.04em; }
+.key-fp code {
+  font-family: var(--font-mono);
+  color: var(--ph-dim);
+  word-break: break-all;
+}
+.key-copy {
+  margin-left: auto;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  color: var(--ph);
+  background: transparent;
+  border: 1px solid var(--line);
+  padding: 0.35rem 0.9rem;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+.key-copy:hover {
+  color: var(--ph-hi);
+  border-color: var(--ph-dim);
+  background: var(--ph-faint);
+}
+.key-note {
+  margin: 1rem 0 0;
+  font-size: 12.5px;
+  color: var(--tx-dim);
+  max-width: 70ch;
+}
+
 /* --------------------------------------------------------------------------
    9. tinkering — the modules
    -------------------------------------------------------------------------- */

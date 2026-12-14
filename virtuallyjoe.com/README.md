@@ -14,6 +14,7 @@ hugo                 # builds to public/
 
 ```
 hugo.toml            config
+data/identity.toml   the public key — body, fingerprint, rotation notes
 content/_index.md    home page (copy lives in the partials)
 layouts/
   _default/          baseof, single (future posts)
@@ -27,6 +28,7 @@ layouts/
     hero.html        tty window, glitch title, matrix rain canvas, stats
     marquee.html     ticker (used twice)
     about.html       ./whoami
+    identity.html    the public key window (renders data/identity.toml)
     tinkering.html   ./tinkering — the modules
     transmissions.html  ./transmissions — field notes
     terminal.html    the shell — full-screen overlay (in baseof, every page)
@@ -48,6 +50,7 @@ State persists while you're in; the page behind is scroll-locked.
 Type `help` inside. Highlights:
 
 - `whoami` · `ls` · `cat FILE` · `neofetch` · `fortune` · `uptime`
+- `cat pubkey` — the ML-KEM-1024 key, straight out of the page's DOM
 - `theme [P1|P3]` — phosphor switch (also the header button)
 - `matrix [OFF|LOW|HIGH]` — rain intensity
 - `sound ON|OFF` — piezo speaker beeps

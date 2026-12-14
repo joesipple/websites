@@ -1,0 +1,18 @@
+{{- /* The public identity key. Rendered from data/identity.toml — the
+       base64 body is re-wrapped at 64 chars here, and the shell's
+       `cat pubkey` reads this block straight out of the DOM. */ -}}
+{{- $k := hugo.Data.identity.pubkey -}}
+<div class="key-window" aria-label="public key">
+  <div class="win-bar">
+    <span class="win-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+    <span class="win-title">joe@joes-macbook-pro — ~/.ssh/joesipple_public.pem</span>
+    <span class="win-meta">PUBLIC</span>
+  </div>
+  <pre class="key-body" id="pubkey">{{ printf "-----BEGIN PUBLIC KEY-----\n%s\n-----END PUBLIC KEY-----" (delimit (findRE ".{1,64}" $k.body) "\n") | safeHTML }}</pre>
+  <div class="key-foot">
+    <span class="key-tag">{{ $k.algo }}</span>
+    <span class="key-tag">{{ $k.standard }}</span>
+    <span class="key-fp">SHA-256 · DER <code>{{ $k.fingerprint }}</code></span>
+    <button class="key-copy" type="button" data-copy-key>COPY</button>
+  </div>
+</div>
