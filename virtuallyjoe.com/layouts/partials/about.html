@@ -35,6 +35,6 @@
   <div class="key-block">
     <p class="motd">$ cat pubkey</p>
     {{ partial "identity.html" . }}
-    <p class="key-note">ML-KEM-1024, FIPS&nbsp;203. Matches the private key in <code>.ssh</code>.</p>
+    <p class="key-note">ML-KEM-1024, FIPS&nbsp;203. SHA-256 fingerprint of the DER shown above: <code>{{ hugo.Data.identity.pubkey.fingerprint }}</code>.</p>
   </div>
 </section>
