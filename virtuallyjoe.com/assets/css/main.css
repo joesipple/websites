@@ -779,12 +779,6 @@ body.rabbit .glitch::after { animation-duration: 0.7s; }
   border-color: var(--ph-dim);
   background: var(--ph-faint);
 }
-.key-note {
-  margin: 1rem 0 0;
-  font-size: 12.5px;
-  color: var(--tx-dim);
-  max-width: 70ch;
-}
 
 /* --------------------------------------------------------------------------
    9. tinkering — the modules

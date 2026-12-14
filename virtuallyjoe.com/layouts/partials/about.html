@@ -24,17 +24,16 @@
     │         ▄▄▄▄▄▄▄▄▄▄▄        │
     └────────────────────────────┘</pre>
       <dl class="spec">
-        <div><dt>SYSTEM</dt><dd>human</dd></div>
-        <div><dt>OS</dt><dd>curiosity&nbsp;9x</dd></div>
-        <div><dt>ROLE</dt><dd>tinkerer</dd></div>
-        <div><dt>BORN</dt><dd>1987</dd></div>
-        <div><dt>STATUS</dt><dd class="ok"><span class="led"></span> ONLINE</dd></div>
+        <div><dt>NAME</dt><dd>joe sipple</dd></div>
+        <div><dt>ROLE</dt><dd>L3 support</dd></div>
+        <div><dt>CO</dt><dd>service express</dd></div>
+        <div><dt>SINCE</dt><dd>2011</dd></div>
+        <div><dt>BASE</dt><dd>howell, mi</dd></div>
       </dl>
     </aside>
   </div>
   <div class="key-block">
     <p class="motd">$ cat pubkey</p>
     {{ partial "identity.html" . }}
-    <p class="key-note">ML-KEM-1024, FIPS&nbsp;203. SHA-256 fingerprint of the DER shown above: <code>{{ hugo.Data.identity.pubkey.fingerprint }}</code>.</p>
   </div>
 </section>

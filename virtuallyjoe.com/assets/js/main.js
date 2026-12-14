@@ -543,9 +543,9 @@
         "MOD-05  UNASSIGNED      ● RESERVED   — awaiting expansion"
       ],
       transmissions: [
-        "2026.12.13  The domain finally points at something",
+        "2026.12.13  virtuallyjoe.com goes live",
         "2026.12.04  2,627",
-        "2026.08.17  A 1970s manual on the internet"
+        "2026.08.17  The IBM 6252, on Scribd"
       ],
       pubkey: [function () {
         var pre = document.getElementById("pubkey");
@@ -645,8 +645,9 @@
       },
       contact: function () {
         return [
-          ["t-ph", "email   " + siteEmail],
-          ["t-ph", "github  " + siteGithub]
+          ["t-ph", "email    " + siteEmail],
+          ["t-ph", "github   " + siteGithub],
+          ["t-ph", "linkedin " + siteLinkedin]
         ];
       },
       rabbit: function () {
@@ -672,6 +673,7 @@
 
     var siteEmail = (document.body.getAttribute("data-email")) || "joe@virtuallyjoe.com";
     var siteGithub = (document.body.getAttribute("data-github")) || "github.com/joesipple";
+    var siteLinkedin = (document.body.getAttribute("data-linkedin")) || "www.linkedin.com/in/joesipple";
 
     function print(lines) {
       if (!lines || !lines.length) return;
