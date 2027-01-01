@@ -1,3 +1,6 @@
+# --- virtuallyjoe.com — the playground; developed locally, stays out of the public repo ---
+virtuallyjoe.com/
+
 # --- Hugo build artifacts (apply to every site in subdirectories) ---
 public/
 **/resources/_gen/
